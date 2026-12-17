@@ -1,0 +1,44 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 755 >>
+stream
+BT /F1 20 Tf 48 744 Td (Journal of AI and Humanities Review) Tj
+/F1 12 Tf 0 -26 Td (Volume 1 | Issue 1 | May 2026) Tj
+0 -22 Td (Table of Contents) Tj
+0 -34 Td /F1 12 Tf (Algorithmic Justice and the Ethics of Responsible AI Governance) Tj
+0 -17 Td /F1 10 Tf (Mei Lin Chen, Arjun Rao) Tj
+0 -15 Td (pp. 1-24 DOI: 10.1234/jahr.2026.001 May 2, 2026) Tj
+0 -34 Td /F1 12 Tf (Narratives in the Age of AI: Storytelling, Memory, and Identity) Tj
+0 -17 Td /F1 10 Tf (Sofia Martinez, Luka Petrovic) Tj
+0 -15 Td (pp. 25-48 DOI: 10.1234/jahr.2026.002 May 2, 2026) Tj
+0 -34 Td /F1 12 Tf (AI, Work, and Human Dignity: Rethinking the Future of Labor) Tj
+0 -17 Td /F1 10 Tf (Thomas Nguyen, Aisha Khalid) Tj
+0 -15 Td (pp. 49-72 DOI: 10.1234/jahr.2026.003 May 2, 2026) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1116
+%%EOF
